@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PARKITT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1 class="title">PARKITT</h1>
+
+    <!-- Parking session -->
+    <section id="session-page" class="page active">
+      <p>Slot: <span id="slotId">A1</span></p>
+      <p>Start Time: <span id="startTime">--:--:--</span></p>
+      <p>Status: <span id="status">Waiting for vehicle...</span></p>
+      <button id="stopBtn">Stop Parking</button>
+    </section>
+
+    <!-- Payment -->
+    <section id="payment-page" class="page">
+      <h3>Payment</h3>
+      <p>Total Time: <span id="time">--</span></p>
+      <p>Fee: ₹<span id="fee">0</span></p>
+      <button id="payBtn">Pay Now</button>
+    </section>
+
+    <!-- Success -->
+    <section id="success-page" class="page">
+      <h3>Payment Successful ✅</h3>
+      <p>Thank you! Please exit within 2 minutes.</p>
+    </section>
+  </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
